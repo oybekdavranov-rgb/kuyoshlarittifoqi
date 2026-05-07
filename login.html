@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Login | Greene's CMS</title>
+  <link rel="stylesheet" href="/admin-static/admin.css">
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <section class="login-card">
+      <div class="brand-pill">Greene's CMS</div>
+      <h1>Staff Login</h1>
+      <p class="muted">Admin panelga kirib saytdagi matn, link, rasm va videolarni boshqaring.</p>
+      <form id="loginForm" class="stack">
+        <label>
+          <span>Email</span>
+          <input type="email" id="email" placeholder="admin@greenes.local" required>
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" id="password" placeholder="••••••••" required>
+        </label>
+        <button type="submit" class="primary-btn">Kirish</button>
+      </form>
+      <p id="loginMessage" class="form-message"></p>
+      <div class="login-help">
+        <strong>Default login:</strong><br>
+        <code>admin@greenes.local</code><br>
+        <code>Admin123!</code>
+      </div>
+      <a href="/" class="subtle-link">← Saytga qaytish</a>
+    </section>
+  </main>
+  <script src="/admin-static/login.js" defer></script>
+</body>
+</html>

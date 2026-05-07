@@ -1,0 +1,9 @@
+{
+  "name": "greenes-cms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website + real admin panel CMS backend for Greene's-style site",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
